@@ -23,7 +23,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto+Slab:wght@300;400&display=swap">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}" id="mw-template-design-vars-child" media="all">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
-    <link rel="stylesheet" href="{{ template_asset('css/corp.css') }}?v=corp1" type="text/css">
+    <link rel="stylesheet" href="{{ template_asset('css/corp.css') }}?v=corp2" type="text/css">
 </head>
 <body class="Corp">
 <div id="main-container" class="corp-main-container">
@@ -34,7 +34,7 @@ description: Home
             <div class="container">
                 <div class="row align-items-center corp-header-row g-3">
                     <div class="col-6 col-md-auto corp-logo-col">
-                        <module type="logo" id="logo" data-defaultlogo="{{ template_asset('img/corp.png') }}"/>
+                        <a href="{{ site_url() }}" id="logo" class="corp-wordmark" style="font-family:'Roboto Slab',serif;font-weight:400;font-size:24px;color:#2974ab;text-decoration:none">Meridian<span style="color:#1f2a36;font-weight:700"> Partners</span></a>
                     </div>
                     <div class="col-6 col-md corp-header-tools">
                         <div id="main-menu" class="corp-header-tools-inner">
