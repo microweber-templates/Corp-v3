@@ -1,0 +1,25 @@
+{
+    "name": "microweber-templates/corp",
+    "description": "Corp — a classic two-column corporate template, ported as a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "corp",
+        "corporate",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://corp.sites.microweber.page/",
+        "target-dir": "Corp"
+    },
+    "license": "MIT"
+}

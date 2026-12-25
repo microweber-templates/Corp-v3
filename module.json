@@ -1,0 +1,11 @@
+{
+    "name": "Corp",
+    "alias": "corp",
+    "description": "Corp \u2014 a classic two-column corporate template, ported as a standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Corp\\Providers\\CorpTemplateServiceProvider"
+    ],
+    "files": []
+}
