@@ -17,7 +17,7 @@ description: Home
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Corp</title>
+    {!! meta_tags_head() !!}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto+Slab:wght@300;400&display=swap">
@@ -54,7 +54,7 @@ description: Home
                 <div class="row corp-box-row">
                     <aside class="col-12 col-md-3 corp-sidebar">
                         <div class="corp-sidebar-inner">
-                            <module type="menu" template="fixed" menu_name="sidebar_menu" id="sidebar_menu"/>
+                            <module type="menu" template="default" menu_name="sidebar_menu" id="sidebar_menu"/>
                         </div>
                     </aside>
 
