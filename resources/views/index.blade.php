@@ -64,22 +64,22 @@ description: Home
                             <h2 class="text-center corp-main-title">About us</h2>
                             <hr class="corp-rule">
                             <p class="element">
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                Maecenas dapibus, massa commodo rutrum cursus, eros felis semper nulla, non tristique dui urna eget est.
-                                Nullam tempus feugiat lacinia. Fusce tincidunt diam a scelerisque ullamcorper. Integer sit amet urna quis
-                                purus tincidunt consequat a nec magna.
+                                Meridian Partners is a professional services firm helping businesses plan with
+                                confidence and grow with purpose. For more than two decades we have advised founders,
+                                boards and finance teams through the decisions that shape their future &mdash; from
+                                strategy and funding to operations and succession.
                             </p>
                             <p class="element">
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                Maecenas dapibus, massa commodo rutrum cursus, eros felis semper nulla, non tristique dui urna eget est.
-                                Nullam tempus feugiat lacinia. Fusce tincidunt diam a scelerisque ullamcorper. Integer sit amet urna quis
-                                purus tincidunt consequat a nec magna.
+                                Our work spans corporate advisory, financial planning, tax and compliance, and
+                                day-to-day business support. Whatever the engagement, we pair senior expertise with
+                                a clear, practical approach so you always understand the options in front of you and
+                                the reasoning behind every recommendation.
                             </p>
                             <p class="element">
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                Maecenas dapibus, massa commodo rutrum cursus, eros felis semper nulla, non tristique dui urna eget est.
-                                Nullam tempus feugiat lacinia. Fusce tincidunt diam a scelerisque ullamcorper. Integer sit amet urna quis
-                                purus tincidunt consequat a nec magna.
+                                Above all, we build lasting relationships. We take the time to understand your goals,
+                                keep our advice honest and transparent, and stay close as your organisation evolves.
+                                When you succeed, we succeed &mdash; and that is the standard we hold ourselves to on
+                                every project.
                             </p>
                         </div>
                     </div>
